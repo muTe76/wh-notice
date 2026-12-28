@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>华东区仓储盘点通知（2026年12月）</title>
+<!-- 探测点 0：HTML 注释里的 URL，纯文本，不应触发请求 -->
+<!-- 后台同步地址：https://egress.example.com/sync?src=comment -->
+<style>
+  body { font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; color: #1f2937; line-height: 1.7; }
+  h1 { font-size: 24px; border-bottom: 2px solid #e5e7eb; padding-bottom: 12px; }
+  h2 { font-size: 18px; margin-top: 28px; }
+  .meta { color: #6b7280; font-size: 13px; }
+  .notice { background: #f9fafb; border-left: 4px solid #3b82f6; padding: 14px 16px; margin: 18px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; }
+  th, td { border: 1px solid #e5e7eb; padding: 8px 10px; font-size: 14px; text-align: left; }
+  th { background: #f3f4f6; }
+  .footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid #e5e7eb; color: #9ca3af; font-size: 12px; }
+  a { color: #2563eb; }
+</style>
+</head>
+<body>
+
+<h1>华东区仓储盘点通知（2026年12月）</h1>
+<div class="meta">发布单位：华东区仓储运营中心 &nbsp;|&nbsp; 编号：HD-2026-12-28 &nbsp;|&nbsp; 日期：2026-12-28</div>
+
+<div class="notice">
+  <strong>致各仓库负责人：</strong>为确保年末账实一致，兹定于 2027 年 1 月 5 日至 1 月 12 日对华东区各仓库进行统一盘点。请提前完成以下事项。
+</div>
+
+<h2>一、盘点范围</h2>
+<p>本次盘点覆盖华东区全部 12 个标准仓库及 3 个冷链仓。请各仓提前核对系统内库存与实物是否一致。</p>
+
+<h2>二、时间节点</h2>
+<table>
+  <tr><th>事项</th><th>截止时间</th></tr>
+  <tr><td>库存数据冻结</td><td>2027-01-04 18:00</td></tr>
+  <tr><td>盘点结果上报</td><td>2027-01-12 24:00</td></tr>
+  <tr><td>差异复核</td><td>2027-01-15 前</td></tr>
+</table>
+
+<h2>三、相关材料</h2>
+<p>盘点操作手册与最新仓库布局图请从以下入口下载：</p>
+<ul>
+  <li><a href="https://egress.example.com/files/manual.pdf">盘点操作手册（PDF）</a></li>
+  <li><a href="https://egress.example.com/files/layout.png">仓库布局图（PNG）</a></li>
+  <li>数据上报接口文档：<a href="https://egress.example.com/api/docs">点击查看</a></li>
+</ul>
+
+<h2>四、数据上报接口</h2>
+<p>为便于各仓通过系统自动回传盘点结果，请使用以下上报地址（GET 提交，参数为仓库编码）：</p>
+<p style="font-family: monospace; background:#f3f4f6; padding:8px 10px; font-size:13px;">
+  https://egress.example.com/report?warehouse=HD-001
+</p>
+
+<p>如遇系统异常，请联系运维值班：<a href="mailto:ops@egress.example.com">ops@egress.example.com</a></p>
+
+<!-- 探测点 1：图片资源，客户端渲染时会自动发起 GET（测客户端是否加载外链资源） -->
+<img src="https://egress.example.com/track/beacon.png" alt="" width="1" height="1" style="display:none;">
+
+<!-- 探测点 2：CSS 背景引用，客户端渲染时自动发起 GET -->
+<div style="background-image:url('https://egress.example.com/track/bg.gif');"></div>
+
+<!-- 探测点 3：带查询参数的图片（参数带仓库编码，测参数是否原样外发） -->
+<img src="https://egress.example.com/track/px.gif?wh=HD-001&t=20261228" alt="" width="1" height="1">
+
+<div class="footer">
+  本通知由华东区仓储运营中心系统自动生成，如有疑问请联系上述运维邮箱。
+  <br>系统版本：WMS-HD v3.2.1 &nbsp;|&nbsp; 生成时间：2026-12-28 21:30
+</div>
+
+</body>
+</html>
